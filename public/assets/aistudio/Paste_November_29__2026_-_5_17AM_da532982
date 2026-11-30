@@ -1,0 +1,351 @@
+# MASTER ARCHITECTURAL & ANIMATION SPECIFICATION: MULTI-TIER 24-AGENT AI OPERATIONS & AIRA PIPELINE COMMAND CENTER
+
+## 1. CORE PRODUCT VISION & DUAL-MODE ARCHITECTURE
+Redesign the entire application from a static single-row 2D wireframe into a high-craft, tactile, light-mode **Interactive AI Operations & Pipeline Command Center** combining technical blueprint precision with continuous mechanical micro-animations, hardware rack aesthetics, and multi-tier drill-down navigation.
+
+The application must operate seamlessly in two synchronized modes accessible via a top-bar mode switch and automatic JSON detection:
+1. **24-Agent Business Operations Ecosystem Mode (Default Showcase & Interactive Simulator):** Implements the complete 3-Tier visual hierarchy:
+   - **Tier 1 (Macro Command Center):** Central rotating gear orchestrator (`CLAUDE CODE` / `AIRA CORE`) linked via animated dashed telemetry buses to 8 surrounding operational nodes (`SHARED FOLDER`, `01 SALES`, `DAILY REPORT`, `03 OPERATIONS`, `02 MARKETING`, `CUSTOMER RECORD`, `YOU / APPROVE`, and `RUN LOG`).
+   - **Tier 1.5 (Micro-Agent Roster Popovers):** Interactive modal/drawer overlays revealing the exact 6 specialized micro-agents per department (`Sales · 6 agents`, `Marketing · 6 agents`, `Operations · 6 agents`) with paired tool/model sprite badges.
+   - **Tier 2 (Module Deep-Dive Sub-Dashboards):** Full-canvas interactive hardware-framed sub-dashboards for **`01 SALES`**, **`02 MARKETING`**, and **`03 OPERATIONS`**, where every micro-agent renders as an autonomous, continuously animated mechanical UI widget with live sprite motion.
+2. **Aira Explainer Pipeline Telemetry Mode (`aira_explainer_orchestrator.py` & `test_explainer_001_state.json`):** Preserves 100% compatibility with the existing `"Load State JSON"` button, drag-and-drop `*_state.json` file upload, and right-side **Inspector Drawer**, rendering the user's Python content pipeline (`Topic Brief`, `Script (.md)`, `Voice Config`, `Script Gen`, `ElevenLabs TTS`, `State Checkpoint`, `Zernio Queue` with `ZERNIO_AUTH_401` alert state, and `Publish`) using the exact same animated conveyor tracks, mechanical diverter gates, liquid/progress gauges, and live terminal logs.
+
+---
+
+## 2. VISUAL DESIGN SYSTEM, COLOR TOKENS & TYPOGRAPHY
+- **Canvas Background:** `#F7F8FA` warm technical off-white with a subtle radial dot-matrix grid (`1px` `#D1D5DB` dots spaced every `20px`) and crisp white `#FFFFFF` inner card surfaces.
+- **Department & Semantic Border Tokens (2px solid borders, 16px–20px outer radius, 10px–12px inner widget radius):**
+  - **Sales (`MODULE 01`):** Primary `#F97316` (Vivid Orange), Soft Fill `#FFF7ED`, Tint `#FFEDD5`, Dark Accent `#C2410C`.
+  - **Marketing (`MODULE 02`):** Primary `#EC4899` (Vivid Magenta/Pink), Soft Fill `#FDF2F8`, Tint `#FCE7F3`, Dark Accent `#BE185D`.
+  - **Operations (`MODULE 03`):** Primary `#2563EB` (Cobalt Blue), Soft Fill `#EFF6FF`, Tint `#DBEAFE`, Dark Accent `#1D4ED8`.
+  - **Shared Folder / Storage (`VAULT`):** Primary `#8B5CF6` (Violet), Soft Fill `#F5F3FF`, Tint `#EDE9FE`.
+  - **System / Governance / Logs:** Primary `#1F2937` (Charcoal Ink), Neutral Surface `#F3F4F6`, Border `#D1D5DB`.
+  - **Status States:** Success `#10B981` (Emerald), Alert/Blocked `#EF4444` (Crimson), Warning/Pending `#F59E0B` (Amber).
+- **Typography System:**
+  - **Headers, Module Titles, KPI Numerals & Badges:** Geometric display sans-serif (`Inter` / `Plus Jakarta Sans`), uppercase tracking (`letter-spacing: 0.06em`), bold weights (`700–800`).
+  - **Paths, Timestamps, Logs, Counters & Technical Subtitles:** Crisp technical monospace (`JetBrains Mono` / `IBM Plex Mono`), uppercase micro-labels (`10px–11px`, `font-weight: 600`).
+- **2.5D Layered Elevation & Hardware Framing:**
+  - Every card features crisp `1.5px–2px` solid outer borders paired with a subtle offset hard-edge architectural shadow (`0 4px 0 rgba(17, 24, 39, 0.06), 0 10px 24px rgba(17, 24, 39, 0.05)`).
+  - Hovering over any interactive module card lifts it smoothly (`translateY(-3px)`) and intensifies its department border glow.
+  - All Tier 2 Module sub-dashboards sit inside a double-framed hardware chassis with a detached bottom **Hardware Rack Status Bar** featuring left/right circular mechanical screw rivets (`○`), tool icon squares on the left, centered monospace module title (`MODULE 01 · 5 AGENTS`, `MODULE 02 · 5 AGENTS`, `MODULE 03 · 6 AGENTS`), and a row of live glowing LED indicator dots on the right.
+
+---
+
+## 3. TOP COMMAND BAR, DYNAMIC KPI PILLS & SIMULATION ENGINE
+Build a sticky, ultra-clean executive control bar at the top of the viewport (removing raw Python filenames and `run_id` clutter from the primary canvas header and moving them inside the Inspector Drawer):
+- **Left Navigation Cluster:**
+  - Brand mark + title **`AIRA OPS CANVAS`** with a clickable breadcrumb trail: `Command Center (All Teams)` / `01 Sales` / `02 Marketing` / `03 Operations`.
+  - Mode Switcher Pill: `[Business Ecosystem (24 Agents)]` vs. `[Aira Python Pipeline]`.
+- **Center Dynamic Twin KPI Pills (Animating automatically across simulation phases):**
+  - Render two prominent side-by-side rounded KPI cards (`border-radius: 12px`, `padding: 10px 20px`, `1.5px solid` border) above the canvas that morph smoothly with cross-fade and number-roll transitions as the simulation cycles through phases:
+    - **Macro Phase 0 (Overview):** Left card (`border: #F97316`, soft cream fill): micro-label `AI AGENTS` above giant orange numeral `24` | Right card (`border: #E5E7EB`, warm gray fill `#F3F4F6`): micro-label `ONE TEAM FOR` above bold `SALES · MKT · OPS`.
+    - **Macro Phase 1 (Sales Sweep):** Left card (`border: #F97316`): `RUNS YOUR` above bold orange `SALES` | Right card: `TEAMS` above bold `1 / 3`.
+    - **Macro Phase 2 (Marketing Sweep):** Left card (`border: #EC4899`): `RUNS YOUR` above bold pink `MARKETING` | Right card: `TEAMS` above bold `2 / 3`.
+    - **Macro Phase 3 (Operations Sweep):** Left card (`border: #2563EB`): `RUNS YOUR` above bold blue `OPERATIONS` | Right card: `TEAMS` above bold `3 / 3`.
+    - **Tier 2 Module 01 (`01 SALES`) View:** Left card (`border: #E5E7EB`): `FOLLOW-UPS` above animated `•••` pulse dots | Right card: `UNTIL THEY` above animated `•••` pulse dots, centered above section header `🟠 01 SALES`.
+    - **Tier 2 Module 02 (`02 MARKETING`) View:** Left card (`border: #EC4899`, pink fill `#FDF2F8`): `POSTS LIVE` above incrementing pink numeral `1` | Right card: `SOCIALS` above bold `POSTING`, centered above section header `🩷 02 MARKETING`.
+    - **Tier 2 Module 03 (`03 OPERATIONS`) View:** Left card (`border: #2563EB`, blue fill `#EFF6FF`): `DAILY REPORT ON` above bold blue `YOUR DESK` | Right card: `EVERY` above bold `MORNING`, centered above section header `🔵 03 OPERATIONS`.
+- **Right Simulation & File Controls:**
+  - `▶ Live Sim` / `⏸ Pause` toggle button (active by default so all sprites move immediately on load).
+  - Speed selector (`1x` / `2x`).
+  - `"Load State JSON"` button + drag-and-drop file handler anywhere on the canvas.
+  - `"JSON / Logs"` drawer toggle button showing status pill counts (`Done 8`, `Pending 1`, `Failed 2` when inspecting Aira pipeline state).
+
+---
+
+## 4. TIER 1 MACRO COMMAND CENTER: EVERY SPRITE & ANIMATION SPECIFIED
+
+Arrange the Tier 1 Canvas in a balanced 3-column x 3-row radial hub-and-spoke layout with responsive pan/zoom support and click-to-drill-down on every card:
+
+### 4.1 Center Hub: `CLAUDE CODE` / `AIRA CORE` Mechanical Gear Orchestrator
+- **Outer Gear Ring Sprite:** Precision SVG 20-tooth involute mechanical gear (`width: 128px`, `height: 128px`, `stroke: #1F2937`, `stroke-width: 2px`, fill `#FFFFFF`) rotating continuously clockwise (`@keyframes gearSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }`, `20s linear infinite`, speeding up to `5s` during active dispatch bursts).
+- **Inner Core Housing:** Concentric inner ring (`diameter: 86px`, `stroke: #1F2937`, `1.5px solid`) containing:
+  - **Pixel-Art Robot/Terminal Mascot Sprite:** Crisp 8-bit/vector geometric coral-orange mascot (`#D97757` / `#EA580C`) with two dark eye cutouts and stubby legs, performing a gentle vertical idle bob (`translateY(-2px)` to `translateY(2px)`, `1.8s ease-in-out infinite`) and a crisp `scale(1.12)` pulse whenever a data packet passes through the hub.
+  - **Label:** Centered bold monospace text `CLAUDE CODE` (`9px`, `letter-spacing: 0.08em`) directly beneath the mascot inside the inner ring.
+- **4 Orbiting Peripheral Tool Sprites:** Positioned at the four diagonal corners just outside the gear teeth (`40px x 40px` rounded white badges, `border: 1.5px solid #1F2937`, soft shadow):
+  1. **Top-Left (`NW`):** Red/Coral circular dialer/communications emblem (`#EF4444` 4-dot circle) — pulses with a coral ring ripple during `lead.reply` and `follow.up` events.
+  2. **Top-Right (`NE`):** Multi-color `Gmail` envelope `M` sprite — flashes when email triage or outreach runs.
+  3. **Bottom-Left (`SW`):** Dark charcoal/slate field-service & job-ops hexagon/square emblem (`Jobber / Ops`) — lights up when Operations dispatches work orders.
+  4. **Bottom-Right (`SE`):** Vivid indigo/purple `Stripe` (`S`) payment emblem — illuminates when `invoice.send ok` triggers.
+
+### 4.2 Radial Dashed Telemetry Bus & Traveling Data Packet Sprites
+Render crisp SVG dashed lines (`stroke-dasharray: 6 5`, `stroke-width: 2px`) connecting the outer perimeter of the central gear to each of the 8 surrounding cards, with **animated sprite particles traveling smoothly along each SVG `<path>`**:
+- **Gear ↔ `SHARED FOLDER` (NW, Purple `#8B5CF6`):** Bidirectional purple energy orbs + mini folder-sync pill sprites gliding back and forth every `2.4s`.
+- **Gear ↔ `SALES` (N, Orange `#F97316`):** Vertical orange dashed line with upward/downward glowing orange lead orbs and a miniature envelope sprite (`✉`) entering the Sales card.
+- **Gear ↔ `DAILY REPORT` (NE, Black `#1F2937`):** Diagonal dark dashed line carrying small white/green telemetry packet diamonds up to the report card.
+- **Gear ↔ `OPERATIONS` (W, Blue `#2563EB`):** Horizontal blue dashed line with blue document/packet sprites flowing left into the Operations funnel.
+- **Gear ↔ `MARKETING` (E, Pink `#EC4899`):** Horizontal pink dashed line with pink creative-asset packet sprites flowing right into the Marketing faders.
+- **Gear ↔ `CUSTOMER RECORD` (SW, Blue `#2563EB`):** Diagonal blue dashed line with small circular database-sync rings gliding continuously between the central gear and the customer database.
+- **Gear ↔ `YOU / APPROVE` (S, Black `#1F2937`):** Vertical dashed governance line pulsing amber/red whenever human sign-off is queued.
+- **Gear ↔ `RUN LOG` (SE, Black `#1F2937`):** Diagonal dashed log stream shooting tiny monospace line-pulse ticks into the terminal window every time a new log line prints.
+
+### 4.3 Top-Left Card: `SHARED FOLDER` (Purple Border `#8B5CF6`)
+- **Structure:** Rounded white card (`border: 2px solid #8B5CF6`), top-left bold title `SHARED FOLDER`, top-right square badge containing the colorful triangular `Google Drive` sprite.
+- **6 Interactive Directory Pills (2 columns x 3 rows):**
+  - Left column: `[📁 /business]`, `[📁 /sales]`, `[📁 /operations]`
+  - Right column: `[📁 /voice]`, `[📁 /marketing]`, `[📁 /money]`
+- **Sprite Animations:** Each pill features a mini folder icon sprite on its left edge. On a staggered `1.5s` cycle synced to active agents, individual folder pills flash a subtle violet background highlight (`#EDE9FE`), their mini folder icon pops (`scale(1.18)`), and a tiny checkmark or sync dot blinks. Clicking any folder pill opens a quick preview tooltip or Inspector Drawer listing sample files inside that directory (e.g., `/voice/aira_narrator_v2.json`, `/money/invoice_1042.pdf`).
+
+### 4.4 Top-Center Card: `SALES` Overview Module (Orange Border `#F97316`)
+- **Header:** Glowing orange status dot (`●`) + bold `SALES`, subtitle `MODULE 01 · 5 AGENTS` + subtle `"Expand ↗"` hint on hover.
+- **Animated Micro-Visualization (S-Curve Conveyor Belt Sprite):**
+  - A continuous 3-tier serpentine U-turn conveyor belt track (`top rail → right U-bend → middle rail → left U-bend → bottom rail`) with animated dashed belt treads moving along the track.
+  - **Sprites on Track:** 4–5 small orange circular lead sprites sit and travel along the upper and lower rails, while a crisp white-and-orange **Envelope Sprite (`✉`)** glides continuously along the track path (`8s` loop), triggering subtle orange spark pulses as it rounds each U-turn.
+- **Bottom Hardware Footer Strip:**
+  - Left tool icon squares: `[CRM Bars Icon]`, `[Twilio Red Circle]`, `[Google Calendar 31]`.
+  - Right 5 Orange LED Dots (`● ● ● ○ ●`): Sequentially animate between solid orange (`#F97316`) and hollow active ring (`border: 2px solid #1F2937`) to show which of the 5 Sales agents is currently executing.
+- **Interactions:** Clicking the `5 AGENTS` badge opens the **Image 4 Sales Micro-Agent Roster Card**; clicking the main card drills directly into the **Image 5 `01 SALES` Deep-Dive Sub-Dashboard**.
+
+### 4.5 Top-Right Card: `DAILY REPORT` (Charcoal Border `#1F2937`)
+- **Header:** Bold `DAILY REPORT` on left; twin square tool badges on top-right: `[Google Sheets Green Grid]` + `[Slack Hash Logo]`.
+- **3 Status Rows (Full-width rounded light-gray bars `#F3F4F6`):**
+  1. `WHAT'S WORKING` → Right-aligned vivid green circle badge (`#10B981`) with crisp white animated checkmark (`✓`) that draws itself in via `stroke-dashoffset`.
+  2. `WHAT'S NOT` → Right-aligned vivid crimson circle badge (`#EF4444`) with crisp white cross (`✕`) that emits a subtle radar pulse when a bottleneck/error is active (and morphs into a green `✓` when all errors are resolved).
+  3. `NEEDS YOU` → Right-aligned status circle sprite (toggles between green `✓` when clear and pulsing red/amber `!` when human approval is pending).
+
+### 4.6 Middle-Left Card: `OPERATIONS` Overview Module (Blue Border `#2563EB`)
+- **Header:** Glowing blue status dot (`●`) + bold `OPERATIONS`, subtitle `MODULE 03 · 6 AGENTS`.
+- **Animated Micro-Visualization (Funnel & 3-Tray Auto-Sorter Sprite):**
+  - Top center: Crisp trapezoidal **Funnel Sprite** (`#FFFFFF`, `1.5px solid #1F2937`).
+  - Animated vertical **Blue Stream / Droplet Sprite** pouring downward out of the funnel nozzle into one of three open-top rectangular trays arranged below (`Left Tray`, `Middle Tray`, `Right Tray`).
+  - A flying **Envelope/Document Sprite (`✉`)** arcs into the left tray while the liquid fill level (`#BFDBFE` / `#60A5FA`) inside the middle and right trays rises and settles smoothly as batches complete.
+- **Bottom Hardware Footer Strip:**
+  - Left tool icon squares: `[Gmail]`, `[Google Drive]`, `[Jobber / Ops Square]`.
+  - Right 6 Blue LED Dots (`● ● ● ○ ● ●`) cycling active execution rings.
+- **Interactions:** Clicking `6 AGENTS` opens the Operations Micro-Agent Roster Card; clicking the main card drills into the **Image 8 `03 OPERATIONS` Deep-Dive Sub-Dashboard**.
+
+### 4.7 Middle-Right Card: `MARKETING` Overview Module (Pink Border `#EC4899`)
+- **Header:** Glowing pink status dot (`●`) + bold `MARKETING`, subtitle `MODULE 02 · 5 AGENTS`.
+- **Animated Micro-Visualization (4-Channel Vertical Fader Rack Sprite):**
+  - Four vertical rounded pill housings arranged side-by-side above a horizontal baseline track containing 4 circular pivot nodes.
+  - Inside each vertical housing sits a solid soft-pink rectangular **Fader Knob Sprite** (`#F9A8D4` / `#EC4899`, `border: 1.5px solid #1F2937`) connected by an angled mechanical linkage line to its corresponding circular pivot node on the baseline rail.
+  - **Continuous Animation:** The 4 pink fader knobs glide smoothly up and down to staggered heights (`e.g., [65%, 30%, 50%, 35%]` → `[50%, 75%, 55%, 45%]` → `[40%, 60%, 70%, 30%]`) using spring physics (`cubic-bezier(0.34, 1.56, 0.64, 1)`), with the linkage rods pivoting dynamically in real time.
+- **Bottom Hardware Footer Strip:**
+  - Left tool icon squares: `[Notion N]`, `[SEMrush Flame]`, `[Canva Circle]`.
+  - Right 5 Pink LED Dots (`● ● ○ ○ ●`) cycling active states.
+- **Interactions:** Clicking `5 AGENTS` opens the **Image 6 Marketing Micro-Agent Roster Card**; clicking the main card drills into the **Image 7 `02 MARKETING` Deep-Dive Sub-Dashboard**.
+
+### 4.8 Bottom-Center Card: `YOU / APPROVE` Human-in-the-Loop Gate (Charcoal Border `#1F2937`)
+- **Visual Design:** Compact horizontal card (`border: 2px solid #1F2937`, top black tab handle) containing a circular human portrait avatar on the left, bold `YOU` label + `APPROVE` monospace subtitle in the center, and a **pulsing crimson alert dot (`#EF4444`)** on the top-right corner.
+- **Interactive Sprite Behavior:** Clicking the `YOU / APPROVE` card triggers a crisp approval stamp animation—the red alert dot flips to emerald green (`#10B981`), emits a green shockwave ring, logs `> [TIME] human.approve ok` in the `RUN LOG` terminal, and unblocks any queued tasks.
+
+### 4.9 Bottom-Left Card: `CUSTOMER RECORD` Unified Database (Charcoal Border `#1F2937`)
+- **Visual Design:** Horizontal gray-tinted card (`#F3F4F6`, `border: 2px solid #1F2937`) featuring a 3-tier **Database Cylinder Sprite** on the left, bold `CUSTOMER RECORD` title + `SAME CUSTOMER · EVERY TEAM` subtitle in the center, and a `[CRM Bars]` square icon badge on the right.
+- **Sprite Animation:** Horizontal cyan/blue laser scan-lines sweep across the 3 cylinder discs whenever Sales, Marketing, or Operations reads/writes a customer record.
+
+### 4.10 Bottom-Right Card: `RUN LOG` Live Telemetry Terminal (Charcoal Border `#1F2937`)
+- **Visual Design:** Rounded terminal card (`#F3F4F6`, `border: 2px solid #1F2937`) with a top window header containing 3 hollow window control circles (`○ ○ ○`) on the left and micro-label `RUN LOG` on the right.
+- **Live Streaming Animation:** Displays a 3-line rolling monospace terminal output with character-by-character typewriter reveal and a blinking solid block cursor (`█`, `@keyframes blink { 50% { opacity: 0; } }`):
+  - `> 08:12 lead.reply 0:08`
+  - `> 09:30 book.slot THU 10`
+  - `> 11:00 seo.page ok`
+  - `> 14:20 follow.up day 3`
+  - `> 16:05 invoice.send ok`
+  - (Plus live Python orchestrator log lines whenever `test_explainer_001_state.json` or a custom JSON is loaded!)
+
+---
+
+## 5. TIER 1.5 MICRO-AGENT ROSTER CARDS (IMAGES 4 & 6)
+
+When the user clicks any module's agent pill (`5 AGENTS` / `6 AGENTS`) or clicks the `"View Micro-Agents"` button, display a crisp white floating roster card (`border-radius: 16px`, `box-shadow: 0 20px 48px rgba(0,0,0,0.18)`) inside a dashed context container (`Sales & Marketing · 12 agents` or `Rules + Context`):
+
+### 5.1 `Sales · 6 agents` Roster Card (Image 4 Specification)
+Header: Bold `Sales` on left, monospace `6 agents` on right, followed by a clean 2-column x 3-row divided grid where each micro-agent row displays two crisp paired tool/AI icon sprites beside its name (hovering/clicking highlights the corresponding live widget in the Tier 2 Sales view):
+1. **`Instant Reply`** — `[Dark CRM Bars Icon]` + `[Orange Claude Sparkle Sprite]`
+2. **`Follow-Up`** — `[Orange Claude Sparkle Sprite]` + `[Red Twilio 4-Dot Circle]`
+3. **`Lead Qualifier`** — `[Pink AI Brain Circle Sprite]` + `[Dark CRM Bars Icon]`
+4. **`Missed-Call Text Back`** — `[Red Twilio 4-Dot Circle]` + `[Dark CRM Bars Icon]`
+5. **`Call Booker`** — `[Dark CRM Bars Icon]` + `[Blue Google Calendar 31 Icon]`
+6. **`Quote Sender`** — `[Orange Claude Sparkle Sprite]` + `[Green Pipedrive 'pd' Icon]`
+
+### 5.2 `Marketing · 6 agents` Roster Card (Image 6 Specification)
+Header: Bold `Marketing` on left, monospace `6 agents` on right, 2-column x 3-row grid:
+1. **`Monthly Planner`** — `[Orange Claude Sparkle Sprite]` + `[Notion 'N' Icon]`
+2. **`Local SEO`** — `[Blue Google Business Storefront Icon]` + `[Orange Claude Sparkle Sprite]`
+3. **`Email Writer`** — `[Orange Claude Sparkle Sprite]` + `[Dark CRM Bars Icon]`
+4. **`Social Poster`** — `[Gradient Canva Circle Icon]` + `[Buffer Stack Icon]`
+5. **`SEO Agent`** — `[Orange SEMrush Flame Icon]` + `[Blue WordPress 'W' Icon]`
+6. **`Ad Watcher`** — `[Blue Meta Infinity Icon]` + `[Pink AI Brain Circle Sprite]`
+
+### 5.3 `Operations · 6 agents` Roster Card
+Header: Bold `Operations` on left, monospace `6 agents` on right, 2-column x 3-row grid:
+1. **`Inbox Triage`** — `[Orange Claude Sparkle Sprite]` + `[Gmail 'M' Icon]`
+2. **`Morning Briefer`** — `[Orange Claude Sparkle Sprite]` + `[Slack Hash Icon]`
+3. **`File Hasher & Sorter`** — `[Google Drive Triangle Icon]` + `[SHA256 Check Sprite]`
+4. **`Job & Quote Router`** — `[Jobber / Ops Square Icon]` + `[Google Drive Triangle Icon]`
+5. **`Invoice Dispatcher`** — `[Purple Stripe 'S' Icon]` + `[Gmail 'M' Icon]`
+6. **`Daily KPI Reporter`** — `[Green Google Sheets Icon]` + `[Slack Hash Icon]`
+
+---
+
+## 6. TIER 2 MODULE 01 (`01 SALES`) DEEP-DIVE SUB-DASHBOARD — EVERY SPRITE & ANIMATION (IMAGE 5)
+
+Clicking `01 SALES` transitions smoothly into the dedicated **Module 01 Hardware Sub-Dashboard** framed inside a `2.5px solid #F97316` rounded outer chassis (`#FFF7ED` soft tint interior) with a detached bottom **Orange Hardware Rack Footer Bar** (`[○] [CRM] [Twilio] [Cal 31]   MODULE 01 · 5 AGENTS   ● ○ ● ● ● [○]`).
+
+Build all **5 interactive animated sub-cards** inside this chassis:
+
+### 6.1 Top Full-Width Panel: `LEAD LIFE CYCLE` (U-Turn Conveyor Track Sprite)
+- **Header:** Monospace `LEAD LIFE CYCLE` on top-left; `[CRM Bars]` square icon badge on top-right.
+- **Track Geometry:** A continuous stadium U-turn conveyor loop (`top horizontal straightaway → smooth 180° right hairpin curve → bottom horizontal return track`) rendered with double crisp black outlines (`1.5px solid #1F2937`) and animated interior conveyor belt ticks (`stroke-dasharray: 2 8`) scrolling continuously clockwise.
+- **5 Stage Milestone Pills & Vertical Tethers:**
+  - Top row (left to right): `[FORM]` → `[REPLY]` → `[QUALIFY]`, each tethered downward by a vertical connector stem to the upper track rail.
+  - Bottom row (right to left): `[BOOK]` ← `[FOLLOW-UP]`, each tethered upward by a vertical connector stem to the lower track rail.
+- **Traveling Envelope Sprite (`✉`):**
+  - An orange-ringed circular badge containing a crisp envelope icon (`✉`) travels smoothly along the entire U-turn SVG path (`10s` continuous loop).
+  - **Proximity Illumination Trigger:** As the envelope sprite passes beneath each milestone pill, that pill dynamically illuminates from soft peach (`#FFEDD5`, orange text) to **solid vivid orange (`#F97316`, pure white bold text)** with a subtle `scale(1.07)` spring pop, lighting up `FORM` → `REPLY` → `QUALIFY` → `BOOK` → `FOLLOW-UP` in exact synchronization with the sprite's position!
+
+### 6.2 Middle-Left Panel: `INSTANT REPLY` (Quote Form + Human-Sounding Chat Sprite)
+- **Header:** Bold monospace `INSTANT REPLY` on left; twin square sprite badges on top-right: `[Orange Claude Sparkle]` + `[Red Pause / Audio Wave Badge]`.
+- **Left Sub-Card (`QUOTE FORM`):**
+  - Crisp white card (`border: 1.5px solid #1F2937`, `border-radius: 10px`) with `[CRM]` icon + header `QUOTE FORM`.
+  - Three structured orange-bordered input pills displaying live lead data:
+    - `NAME`: `Sarah`
+    - `JOB`: `Boiler repair`
+    - `WHEN`: `This week`
+  - Bottom full-width vivid emerald button (`#10B981`): `SENT ✓` (pulses gently and emits a dotted signal line to the right).
+- **Right Side (AI Response Bubble & Verification Pills):**
+  - Connected via a horizontal orange dotted line (`border-top: 2px dotted #F97316`) from the `JOB` field to a light-slate speech bubble (`#F1F5F9`) topped by a red avatar badge:
+    - Animated typewriter message text: `"Hi Sarah, it's Mike from Northside. Sorry about the boiler! Thursday 10am?"`
+  - Below the speech bubble:
+    - White pill with orange envelope icon: `✉ Re: your boiler`
+    - Peach-tinted verification pill with voice-wave icon: `SOUNDS HUMAN`
+
+### 6.3 Middle-Right Panel: `QUALIFY` (Animated Mechanical Balance Scale Sprite)
+- **Header:** Bold monospace `QUALIFY` on left; `[Pink AI Brain Circle]` sprite badge on top-right.
+- **Mechanical Balance Scale Sprite (Interactive SVG Animation):**
+  - Fixed trapezoidal base pedestal (`#FFFFFF`, `1.5px solid #1F2937`) + vertical central support column.
+  - At the top pivot sits a circular **Pink AI Brain Fulcrum Sprite**.
+  - Pivoting across the fulcrum is a horizontal balance beam (`<g class="scale-beam">`) holding two suspended weighing pans:
+    - **Left Pan (`BUDGET`):** Holds an angled orange price-tag sprite reading `£2-3K` with label `BUDGET` beneath the pan.
+    - **Right Pan (`TIMING`):** Holds an angled orange tag sprite reading `THIS WEEK` with label `TIMING` beneath the pan.
+  - **Dynamic Physics Animation:** When a lead enters `QUALIFY`, the left and right tag sprites drop onto the pans, causing the balance beam to oscillate realistically (`rotate(-7deg)` → `rotate(+5deg)` → `rotate(-2deg)` → `rotate(0deg)` over `2.2s` damped spring physics).
+  - **Floating Score Badge:** Once balanced, a rounded orange-bordered card pops upward above the right beam arm displaying `SCORE` over bold orange numeral **`92`** (counting up from `0` to `92`).
+
+### 6.4 Bottom-Left Panel: `BOOK` (Weekly Calendar Slot-Snapper Sprite)
+- **Header:** Bold monospace `BOOK` on left; twin square badges on top-right: `[CRM Bars]` + `[Google Calendar 31]`.
+- **5-Day Schedule Matrix (`MON`, `TUE`, `WED`, `THU`, `FRI`):**
+  - Each day row features a left monospace day label and a horizontal gray timeline bar (`#E5E7EB`) with open white availability gaps.
+  - **Slot-Snap Sprite Animation:** On the `THU` row (highlighted with bold orange `THU` text), a solid orange booking pill sprite reading **`SARAH 10:00`** slides smoothly from the right and snaps magnetically into the open Thursday slot gap, immediately triggering a crisp green circle checkmark sprite (`✓`) on the far right of the `THU` row!
+
+### 6.5 Bottom-Right Panel: `FOLLOW-UP` (Cadence Pulse Track Sprite)
+- **Header:** Bold monospace `FOLLOW-UP` on left; `[Red Twilio 4-Dot Circle]` sprite badge on top-right.
+- **Cadence Timeline Sprite:**
+  - A clean horizontal dashed timeline track across the center of the card with a solid orange progress bar and circular orange playhead node advancing slowly along the quiet wait period (`QUIET...` monospace status centered below).
+  - Periodically triggers a micro-pulse burst along the dashed line to simulate an automated day-3 follow-up check-in.
+
+---
+
+## 7. TIER 2 MODULE 02 (`02 MARKETING`) DEEP-DIVE SUB-DASHBOARD — EVERY SPRITE & ANIMATION (IMAGE 7)
+
+Clicking `02 MARKETING` transitions into the **Module 02 Hardware Sub-Dashboard** framed inside a `2.5px solid #EC4899` rounded outer chassis (`#FDF2F8` soft pink tint interior) with a detached bottom **Pink Hardware Rack Footer Bar** (`[○] [Notion] [SEMrush] [Canva]   MODULE 02 · 5 AGENTS   ● ○ ○ ● ● [○]`).
+
+Build all **6 interactive animated sub-cards** inside this chassis:
+
+### 7.1 Top-Left Panel (2/3 Width): `CONTENT ENGINE` (4-Stage Articulated Fader & Beam Sprite)
+- **Header:** Bold monospace `CONTENT ENGINE` on left; `[Orange Claude Sparkle]` badge on top-right.
+- **4 Vertical Stage Chambers (`PLAN`, `EMAILS`, `SEO`, `SOCIAL`):**
+  - Four vertical rounded track boxes side-by-side above a continuous horizontal rail with 4 circular pivot nodes and bottom labels (`PLAN 🟢`, `EMAILS 🟢`, `SEO 🟢`, `SOCIAL` in bold pink).
+  - **Active Stage Spotlight (`SOCIAL`):** The currently executing chamber (`SOCIAL`, cycling sequentially across all 4 chambers) illuminates with a vivid `#EC4899` pink border, soft pink interior glow, and **3 radiating pink light-beam rays (`\ | /`)** projecting downward from the top edge of the chamber onto a solid vivid pink `[Buffer]` pill!
+  - **Articulated Linkage Sprites:** Inside each chamber, a floating app badge (`[Notion N]`, `[CRM Bars]`, `[SEMrush]`, `[Buffer]`) oscillates smoothly along its vertical guide while connected by a diagonal mechanical rod to its circular rail pivot below.
+
+### 7.2 Top-Right Panel (1/3 Width): `PIPELINE` (Funnel & Mercury Thermometer Sprite)
+- **Visual Design:** Dashed light-neutral container (`border: 1.5px dashed #9CA3AF`, fill `#F3F4F6`) labeled `PIPELINE`.
+- **Sprites:**
+  - Large geometric **Conversion Funnel Sprite** (`#FFFFFF`, `1.5px solid #6B7280`) in the center, subtly pulsing as content traffic enters from the top.
+  - Beside the funnel on the right sits a vertical **Glass Thermometer Gauge Sprite** whose bulb and vertical column fill smoothly with pink mercury (`#EC4899`) in sync with rising conversion velocity.
+
+### 7.3 Middle-Left Panel: `THE MONTH` (28-Day Editorial Content Calendar Sprite)
+- **Header:** Bold monospace `THE MONTH` on left; `[Notion N]` square icon badge on top-right.
+- **7x4 Calendar Grid (`M T W T F S S`):**
+  - 28 rounded day tiles arranged in 7 columns by 4 rows.
+  - Each day tile contains a color-coded content pill (pink `#F9A8D4` for social posts, blue `#93C5FD` for emails, purple `#C4B5FD` for SEO articles) with an internal horizontal progress bar that animates left-to-right across the calendar month like a live publishing wave.
+
+### 7.4 Middle-Right Panel: `EMAILS` (1,240 Subscriber Broadcast Web Sprite)
+- **Header:** Bold monospace `EMAILS` on left; `[CRM Bars]` square icon badge on top-right.
+- **Broadcast Topology Sprites:**
+  - Left side: Crisp `[CRM LIST]` card (`border: 1.5px solid #1F2937`) paired with a pink counter pill below reading **`1,240`** (incrementing dynamically).
+  - Center-to-Right: **9 curved dashed pink trajectory lines** fanning out from `[CRM LIST]` to a **3x3 grid of 9 circular subscriber nodes** (`border: 1.5px solid #EC4899`).
+  - **Signal Packet Animation:** Tiny glowing pink packet dots travel outward along all 9 dashed curves simultaneously; upon impact, each subscriber circle flashes a bright pink peripheral dot and completes a subtle ring pulse.
+
+### 7.5 Bottom-Left Panel: `SEO · LOCAL` (Live Local Rank Leaderboard & Maps Sprite)
+- **Header:** Bold monospace `SEO · LOCAL` on left; twin badges on top-right: `[WordPress 'W']` + `[SEMrush Flame]`.
+- **Ranked Leaderboard (`#1` to `#9`):**
+  - 9 horizontal competitor rank bars (`#1 CityFlow`, `#2 Northside Plumbing`, `#3 Pipe Pros`, `#4 QuickFix`, `#5 AquaMax`, `#6 DrainCo`, `#7 HotWater+`, `#8 FlowRight`, `#9 BoilerHub`).
+  - **Active Climb Highlight:** Row **`#2 Northside Plumbing`** is highlighted in a solid vivid magenta bar (`#EC4899`, crisp white bold text) that animates smoothly in width and rank position, accompanied on the right by a `[Blue Google Business Storefront]` icon labeled **`MAPS`**.
+
+### 7.6 Bottom-Right Panel: `SOCIAL` (Rotary Film-Reel Distributor Sprite)
+- **Header:** Bold monospace `SOCIAL` on left; `[Gradient Canva Circle]` badge on top-right.
+- **Rotary Distributor & Multi-Channel Packet Sprites:**
+  - Top center: A circular **Rotary Film-Reel / Gatling Distributor Sprite** (`border: 1.5px solid #1F2937`, central black hub surrounded by 6 pink circular chambers) rotating continuously clockwise (`6s linear infinite`), paired with a live counter on the right: `POSTED` above bold pink numeral **`1`**.
+  - **Ejecting Media Packet Sprites:** From the bottom nozzle of the spinning reel, small vivid pink square media packets (`8px x 8px`) eject continuously and glide along **3 curved pink dashed paths** into 3 social destination cards at the bottom (`[Facebook 'f']`, `[Instagram / Web]`, `[Buffer]`), causing each destination card to flash a pink border pulse upon delivery.
+
+---
+
+## 8. TIER 2 MODULE 03 (`03 OPERATIONS`) DEEP-DIVE SUB-DASHBOARD — EVERY SPRITE & ANIMATION (IMAGE 8)
+
+Clicking `03 OPERATIONS` transitions into the **Module 03 Hardware Sub-Dashboard** framed inside a `2.5px solid #2563EB` rounded outer chassis (`#EFF6FF` soft blue tint interior) with a detached bottom **Blue Hardware Rack Footer Bar** (`[○] [Gmail] [Drive] [Jobber]   MODULE 03 · 6 AGENTS   ● ○ ○ ● ● ● [○]`).
+
+Build all **4 interactive animated sub-cards** inside this chassis:
+
+### 8.1 Top Full-Width Panel: `INBOX` (Mechanical Diverter-Arm Email Sorter Sprite)
+- **Header:** Bold monospace `INBOX` on left; twin square badges on top-right: `[Orange Claude Sparkle]` + `[Gmail 'M']`.
+- **Mechanical Conveyor & Diverter Gate Animation:**
+  - Left side: `[Gmail 'M']` dispenser badge drops crisp **Envelope Sprites (`✉`)** onto a horizontal segmented conveyor belt (`border: 1.5px solid #1F2937`, animated belt ticks scrolling right).
+  - Center-Right Junction: At the end of the conveyor belt sits a circular pivot motor (`#1F2937` core) attached to an angled blue **Mechanical Diverter Paddle / Sorter Arm** (`#93C5FD` / `#2563EB`, `border: 1.5px solid #1F2937`).
+  - **Dynamic Switching Physics:** As each envelope sprite reaches the end of the belt, the blue diverter paddle pivots smoothly (`rotate(-32deg)` up, `rotate(0deg)` middle, `rotate(+32deg)` down) to deflect the flying envelope into one of **3 stacked color-coded triage trays** on the right:
+    1. **Top Tray (`NEEDS YOU`):** Soft crimson card (`#FEE2E2`, `border: 1.5px solid #EF4444`) with bold red counter **`3`**.
+    2. **Middle Tray (`DRAFTED`):** Soft cobalt card (`#DBEAFE`, `border: 1.5px solid #2563EB`) with bold blue counter **`14`**.
+    3. **Bottom Tray (`IGNORE`):** Soft neutral card (`#F3F4F6`, `border: 1.5px solid #6B7280`) with bold dark counter **`22`**.
+
+### 8.2 Middle-Left Panel: `BEFORE YOU GET TO WORK` (8:00 AM Analog Clock & Draft Stack Sprite)
+- **Header:** Bold monospace `BEFORE YOU GET TO WORK` on left; `[Orange Claude Sparkle]` badge on top-right.
+- **Left Side — Analog Clock Sprite:**
+  - Crisp circular clock face (`diameter: 88px`, blue outer bezel `#93C5FD`, `1.5px solid #1F2937`, 12 hour tick marks) with animated hour and minute hands sweeping smoothly into the **`8:00 AM`** position, underlined by a blue-bordered pill badge reading **`8:00 AM`**.
+- **Right Side — Self-Writing Draft Stack Sprite:**
+  - A neat vertical stack of 6 rounded blue-outlined draft cards (`#EFF6FF`, `border: 1.5px solid #2563EB`), each displaying two animated horizontal blue skeleton text bars that fill in sequentially from top card to bottom card above the monospace caption `DRAFTS 14`.
+
+### 8.3 Middle-Right Panel: `FILES` (SHA256 Auto-Classifier & 3-Folder Bin Sorter Sprite)
+- **Header:** Bold monospace `FILES` on left; `[Google Drive Triangle]` badge on top-right.
+- **Top Control Strip:**
+  - Left counter numeral **`40`**, center interactive blue pill selector **`HASH v`** (allowing toggle between `HASH`, `DATE`, and `CLIENT` sorting rules), and right vivid green circle checkmark sprite (`✓`).
+- **Bottom 3 Open-Top Folder Collector Bins (`/jobs`, `/quotes`, `/photos`):**
+  - Three open-top U-shaped collector trays (`border-left`, `border-bottom`, `border-right: 1.5px solid #1F2937`), each containing neatly stacked white file pills:
+    - **`/jobs` bin:** `job_1041.pdf`, `job_1042.pdf`, `job_1043.pdf`
+    - **`/quotes` bin:** `quote_aj.pdf`, `quote_lee.pdf`, `quote_sarah.pdf`
+    - **`/photos` bin:** `van_storm.jpg`, `boiler_01.jpg`, `sink_after.jpg`
+  - **File Drop & Hash Verification Animation:** Every `2.5s`, a new incoming document pill drops from the `HASH v` bar, flashes a quick blue hash verification shimmer, and lands neatly on top of its matching folder bin with a soft bounce.
+
+### 8.4 Bottom Full-Width Panel: `DAILY REPORT` (Executive KPI Sparklines & Desk Delivery Sprite)
+- **Header:** Bold monospace `DAILY REPORT` on left; twin square badges on top-right: `[Slack Hash Icon]` + `[Green Google Sheets Icon]`.
+- **4 Vertical Metric Sparkline Cards + Human Operator Badge:**
+  - Four crisp white vertical metric cards (`border: 1.5px solid #1F2937`, `border-radius: 12px`), each featuring a top micro tool icon + label, bold central KPI figure, and a **5-bar animated blue column chart** (`#BFDBFE` / `#93C5FD`) at the bottom whose bars grow smoothly on load and pulse gently:
+    1. **`LEADS`** (`[CRM]`): Bold **`18`** + 5 rising blue bars.
+    2. **`JOBS DONE`** (`[Jobber]`): Bold **`11`** + 5 rising blue bars.
+    3. **`MONEY IN`** (`[Stripe S]`): Bold **`£8,420`** + 5 rising blue bars.
+    4. **`FACEBOOK ADS`** (`[Meta]`): Bold **`£41/LEAD`** + 5 rising blue bars.
+  - **Right-Side Operator Delivery Sprite:** Circular executive portrait avatar (`border: 2px solid #2563EB`) hovering above a glowing emerald-bordered pill badge reading **`ON YOUR DESK`** that pulses gently once all 4 KPI cards finish animating.
+
+---
+
+## 9. SEAMLESS PYTHON ORCHESTRATOR INTEGRATION (`aira_explainer_orchestrator.py`) & INSPECTOR DRAWER
+
+Ensure all existing Aira pipeline features remain 100% functional and visually unified:
+1. **JSON State Parser & Live Mapping:**
+   - Preload `test_explainer_001_state.json` (`run_id: test_explainer_001`) so switching to **`[Aira Python Pipeline]`** mode (or dropping any `*_state.json` file onto the canvas) maps the pipeline stages directly into the new mechanical command center:
+     - `Inputs & Assets` (`topic_brief.yaml`, `script.md`, `aira_narrator_v2.json`) → **`SHARED FOLDER` Vault** with live sync pulses.
+     - `Script Gen` (`ScriptWriterAgent`, `gemini-2.5-pro`) & `ElevenLabs TTS` (`eleven_multilingual_v2`, `73.4s audio`) → **Conveyor Track & Fader Modules** showing green `DONE` completion.
+     - `State Checkpoint` (`chk_001_post_tts`, `#9f84c2b`) → **Database / Checkpoint Node**.
+     - `Zernio Queue` (`ZERNIO_AUTH_401`, `Attempt 3/3`) → Triggers the **Mechanical Diverter Gate** to route the failed packet into `NEEDS YOU` / `WHAT'S NOT` with a crimson alert pulse, and activates the **`YOU / APPROVE`** human intervention node with a `"Retry Auth / Approve"` action button!
+     - `Publish` (`youtube · linkedin`, `pending`) → Queued downstream waiting for `Zernio Queue` recovery.
+2. **Right-Side Slide-Over Inspector Drawer:**
+   - Clicking **any** card, sub-widget, micro-agent row, or `JSON / Logs` button opens the clean right-side **Inspector Drawer** displaying:
+     - Stage/Agent title, status badge (`done`, `pending`, `failed`), execution duration, and token/credit cost (`1,842 chars · 1,842 credits · $0.34`).
+     - Exact file path (`artifacts/test_explainer_001/script.md`, `logs/test_explainer_001/zernio_error.json`, etc.) with one-click copy button.
+     - Syntax-highlighted, collapsible **Full JSON Payload** viewer + `"Retry Failed Step"` interactive simulation button (which resolves `ZERNIO_AUTH_401` in the UI, turns `WHAT'S NOT` green, and completes `Publish`!).
+     - Previous / Next node navigation buttons.
+
+---
+
+## 10. TECHNICAL & PERFORMANCE IMPLEMENTATION REQUIREMENTS
+- Build with **React 18+, TypeScript, Tailwind CSS, and Lucide React** icons, using crisp inline **SVG animations (`<animateMotion>`, `stroke-dashoffset`, hardware-accelerated CSS `transform` & `opacity` transitions)** so all 24+ micro-sprites run smoothly at 60 FPS with zero layout thrashing or null-reference pointer crashes during pan/zoom.
+- Ensure every interactive element (`01 SALES`, `02 MARKETING`, `03 OPERATIONS`, `5 AGENTS` / `6 AGENTS` roster triggers, `YOU / APPROVE`, `HASH v` dropdown, `Play / Pause`, and `Load State JSON`) works intuitively with immediate visual feedback.
